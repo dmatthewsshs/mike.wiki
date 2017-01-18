@@ -22,17 +22,17 @@ Mike is a modular bag organizer to provide optimum use of space for your ever ev
 
 Below is a few pictures of how mike might look for you. 
 
-[1](img/furled.png)  
+![1](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/furled.png)  
 
-![2](img/unfurled 2.png)  
+![2](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/un furled.png)  
 
 Mike is able to hold items up to ~a circle of radius 50mm, and can be extended verticals indefinitely. 
 
 Mike is extremely adaptable because they are composed of just a few types of parts; shell pieces, and interiors. 
 
-![shell](img/shell.png)
+![shell](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/shell.png)
 
-![usb](img/usb.png)
+![usb](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/usb.png)
 
 
 
