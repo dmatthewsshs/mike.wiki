@@ -19,6 +19,12 @@ Mike came out of David's wearing of a messenger bag. They noticed that often tim
 
 # Meet 'mike'
 
+Mike is a modular bag organizer to provide optimum use of space for your ever evolving and changing needs. 
+
+Below is a few pictures of how mike might look for you. 
+
+![1](furled)
+![2](unfurled)
 
 
 # The cost of 'mike'
