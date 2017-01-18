@@ -24,7 +24,7 @@ Below is a few pictures of how mike might look for you.
 
 ![1](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/furled.png)  
 
-![2](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/un furled.png)  
+![2](https://raw.githubusercontent.com/wiki/dmatthewsshs/mike/img/unfurled.png)  
 
 Mike is able to hold items up to ~a circle of radius 50mm, and can be extended verticals indefinitely. 
 
