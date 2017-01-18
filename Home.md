@@ -28,6 +28,7 @@ Below is a few pictures of how mike might look for you.
 
 Mike is extremely adaptable because they are composed of just a few types of parts; shell pieces, and interiors. 
 [shell](shell.png)
-[usb](USB.png)
+[usb](usb.png)
+
 # The cost of 'mike'
 # How can I get one?
