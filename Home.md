@@ -17,6 +17,7 @@ David Matthews and Chang Zou are seniors in high school who have spent the last 
 Mike came out of David's wearing of a messenger bag. They noticed that often times when they wanted to bring small items to school they would not fit in the organizers and there was always a huge amount of unused space to the side of papers. After polling many students and staff at Somerville High School, David and Chang realized that many people have this problem too even though they don't all wear messenger bags.
 
 # Meet 'mike'
+## Watch our promotional video [here](https://youtu.be/2ZNgtxQuLSE)
 
 Mike is a modular bag organizer to provide optimum use of space for your ever evolving and changing needs. 
 
