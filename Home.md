@@ -5,8 +5,7 @@ The below is for a project: not an actual product.
 * [About Us](#about-us)
 * [Why 'mike'](#why-we-created-mike)
 * [meet 'mike'](#meet-mike)
-* [Costs](#the-cost-of-mik)
-* [Purchases](#how-can-I-get-one)
+* [Costs](#the-cost-of-mike)
 
 
 # About Us
@@ -23,12 +22,24 @@ Mike is a modular bag organizer to provide optimum use of space for your ever ev
 
 Below is a few pictures of how mike might look for you. 
 
-[1](furled.png)
-[2](unfurled 2.png)
+[1](furled.png)  
+[2](unfurled 2.png)  
+
+Mike is able to hold items up to ~a circle of radius 50mm, and can be extended verticals indefinitely. 
 
 Mike is extremely adaptable because they are composed of just a few types of parts; shell pieces, and interiors. 
 [shell](shell.png)
+
 [usb](usb.png)
 
+
+
 # The cost of 'mike'
-# How can I get one?
+
+If you would like to make mike yourself, it's free! The entire mike project is released under the CC BY-SA license. Email David.matthews@mosaicsystems.com for details. 
+
+Retail: 
+Currently mike is available for sale in two forms
+
+* 40$ entirely 3D printed Or
+* 120$ aluminum shell for added protection and shine
