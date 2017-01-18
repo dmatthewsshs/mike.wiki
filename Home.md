@@ -23,8 +23,8 @@ Mike is a modular bag organizer to provide optimum use of space for your ever ev
 
 Below is a few pictures of how mike might look for you. 
 
-![1](furled)
-![2](unfurled)
+![1](furled.png)
+![2](unfurled.png)
 
 
 # The cost of 'mike'
